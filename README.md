@@ -1,57 +1,114 @@
-![Invasão Zumbi na Chapada Diamantina](zumbi-rural-3.png)
+\# 🧟‍♂️ Invasão Zumbi na Chapada Diamantina
 
-## 🎮 Sobre o jogo
 
-*Invasão Zumbi na Chapada Diamantina* é um jogo 2D desenvolvido no **Unity**, no estilo *top-down*, ambientado na zona rural da Chapada Diamantina, Bahia.
 
-Após uma misteriosa infecção transformar grande parte da população em zumbis, a **Capitã Silva**, uma ex-militar armada com um rifle, precisa atravessar áreas infestadas, enfrentar inimigos e alcançar um abrigo nas montanhas.
+Jogo 2D isométrico de ação e sobrevivência, ambientado em uma vila rural da Chapada Diamantina, e desenvolvido na \*\*Unity (URP 2D)\*\* como projeto avaliativo da disciplina de Programação de Jogos do Curso de Jogos Digitais da UNEB ministrada pelo Prof. Murilo Boratto.
 
-## ⚙️ Mecânicas principais
 
-- Movimentação do personagem e ataques com rifle.
-- Inimigos com diferentes níveis de dificuldade.
-- Coleta de munição e kits médicos.
-- Sistema de pontuação e condições de vitória e derrota.
-- Temporizador regressivo.
-- Tela inicial com seleção do personagem e instruções.
-- Tela final com pontuação e resultado da partida.
 
-**Objetivo:** atravessar o cenário da esquerda para a direita, sobreviver aos ataques e derrotar a horda final de zumbis para alcançar o refúgio.
+🔗 \*\*Jogue online no Unity Play:\*\* https://play.unity.com/en/games/9d5ddb56-9e61-45e6-a38e-c7b1793daa24/invasao-zumbi-na-chapada-diamantina
 
-## 🛠️ Tecnologias
+&#x20;
 
-- **Engine:** Unity 2022.3.27f1 ou 6000.3.0f1
-- **Linguagem:** C#
-- **Estilo:** 2D Top-Down
-- **Recursos:** Sprites, Prefabs, Física 2D, Animações e Partículas
+👤 \*\*Desenvolvido por:\*\* Karen Valadares Trippo
 
-## 📊 Critérios de avaliação
 
-| Critério | Peso |
-|---|---:|
-| Programação e física dos elementos | 70% |
-| Organização visual da cena | 10% |
-| Game Design e jogabilidade | 20% |
-| **Total** | **100%** |
 
-A ausência ou implementação parcial de cada requisito essencial poderá resultar em desconto de **1 ponto** na nota final.
+\---
 
-## 📦 Entrega
 
-A atividade poderá ser desenvolvida **individualmente ou em dupla**.
 
-**Prazo do Upload via Classroom:** 30/11/2026, até as 12h.
+\## 🎯 Objetivo do Jogo
 
-Enviar pelo Google Classroom um arquivo de texto contendo:
+Atravessar a vila rural infestada, gerenciar munição e saúde ao coletar suprimentos pelo caminho, eliminar a \*\*Horda Final\*\* de Zumbis que cerca a zona de extração e embarcar no \*\*Helicóptero de Evacuação\*\* para escapar com a maior pontuação possível.
 
-1. Link do jogo no Unity Play.
-2. Link do repositório GitHub com o código-fonte.
-3. Link do vídeo de gameplay no YouTube.
 
-## 📚 Referência
 
-[Zombie Rural — Vídeo de referência](https://www.youtube.com/watch?v=vqDu9_FdA0A&t=29s)
+\---
 
----
 
-**Boa sorte e bom desenvolvimento!**
+
+\## 🎮 Controles e Mecânicas
+
+\* \*\*Movimentação (8 direções isométricas):\*\* `W, A, S, D` ou `Setas Direcionais`
+
+\* \*\*Disparar Rifle:\*\* `Barra de Espaço` ou `Clique Esquerdo do Mouse`
+
+\* \*\*Personagens Jogáveis:\*\* Escolha na tela inicial entre \*\*Capitã Silva\*\* e \*\*Capitão Silva\*\*, ambos com animações completas em 8 direções (`Idle` e `Run` via `Blend Tree 2D`).
+
+
+
+\---
+
+
+
+\## 🧟 Tipos de Inimigos e Pontuação
+
+
+
+| Inimigo | Comportamento | Resistência | Pontuação |
+
+| :--- | :--- | :---: | :---: |
+
+| \*\*Andarilho (`Zombie1`)\*\* | Movimentação lenta em patrulha e perseguição próxima | 50 HP (2 tiros) | \*\*100 pts\*\* |
+
+| \*\*Turista Infectado (`Zombie2`)\*\* | Alta velocidade de perseguição e ataque ágil | 50 HP (2 tiros) | \*\*150 pts\*\* |
+
+| \*\*Trabalhador Rural (`Zombie3`)\*\* | Alta resistência e dano elevado no contato | 125 HP (5 tiros) | \*\*300 pts\*\* |
+
+
+
+\* \*\*Horda Final:\*\* Grupo de 6 infectados posicionados ao redor do helicóptero, os quais bloqueiam a extração até serem completamente eliminados.
+
+
+
+\---
+
+
+
+\## 🎒 Itens Coletáveis Implementados
+
+Para equilibrar a progressão e recompensar a exploração do cenário, foram criados e distribuídos pelo mapa:
+
+\* \*\*Caixa de Munição (`+20 balas`):\*\* Restaura a capacidade de munição do rifle (até o limite de 60 balas).
+
+\* \*\*Kit Médico (`+30 HP`):\*\* Recupera pontos de vida do personagem (até o máximo de 100 HP).
+
+
+
+\---
+
+
+
+\## 🛠️ Estrutura Técnica do Projeto
+
+\* \*\*Cenas (`Assets/Scenes`):\*\*
+
+&#x20; 1. `MenuInicial`: Apresentação do jogo, regras, controles e seleção de personagem (`PlayerPrefs`).
+
+&#x20; 2. `MainScene`: Fase principal com cenário isométrico, HUD dinâmica em tempo real (`TextMeshPro`), sistema de combate, coletáveis e horda final.
+
+&#x20; 3. `TelaFinal`: Exibição dinâmica de \*\*Vitória\*\* ou \*\*Derrota\*\*, da pontuação final alcançada e opção de retorno ao menu.
+
+\* \*\*Scripts Principais (`Assets/Scripts`):\*\*
+
+&#x20; \* `PlayerController.cs`: Movimentação física (`Rigidbody2D`), controle do `Blend Tree 2D` em 8 direções, disparos com rotação direcional e gerenciamento de vida/munição.
+
+&#x20; \* `ZumbiController.cs`: Detecção de proximidade, perseguição ao jogador, dano contínuo por contato e contabilização da horda final.
+
+&#x20; \* `Projetil.cs`: Detecção de colisão com inimigos, aplicação de dano e instanciação de partículas de impacto.
+
+&#x20; \* `ItemColetavel.cs`: Lógica modular para coleta de munição e kits médicos.
+
+&#x20; \* `HelicopteroEvacuacao.cs`: Verificação da eliminação da horda final e transição para a cena de vitória.
+
+&#x20; \* `GameManager.cs`, `MenuController.cs` e `TelaFinalController.cs`: Controle de estado global, pontuação, HUD e fluxo entre cenas.
+
+\* \*\*Efeitos Visuais, Prefabs e Colisões:\*\*
+
+&#x20; \* Prefabs reutilizáveis para `Bala`, `ClaraoDisparo` e `ParticulaSangue` (`Particle System` com \*Texture Sheet Animation\* e materiais URP 2D).
+
+&#x20; \* Bloqueio físico das construções e dos veículos configurado via `Tilemap Collider 2D`, mantendo as estradas e as entradas das casas navegáveis.
+
+
+
