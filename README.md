@@ -6,9 +6,9 @@ Jogo 2D isométrico de ação e sobrevivência, ambientado em uma vila rural da 
 
 
 
-🔗 \*\*Jogue online no Unity Play:\*\* https://play.unity.com/en/games/9d5ddb56-9e61-45e6-a38e-c7b1793daa24/invasao-zumbi-na-chapada-diamantina
+🔗 \*\*Jogue online no Unity Play:\*\* https://play.unity.com/en/games/e521b447-aa98-4777-a82d-947d983c501f/invasao-zumbi-na-chapada-karen
 
-&#x20;
+YOUTUBE: https://www.youtube.com/watch?v=lCncZ7g-bg8
 
 👤 \*\*Desenvolvido por:\*\* Karen Valadares Trippo
 
